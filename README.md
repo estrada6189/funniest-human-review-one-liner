@@ -8,7 +8,7 @@ A single-sentence product review of the human experience, as if the whole thing 
 
 > Arrived without a manual, needs eight hours of sleep to boot up, and the warranty expires the second you start enjoying it: 2/5 stars.
 
-**133 characters** · 24 words · one sentence · closes with a star rating.
+**134 characters** · 24 words · one sentence · closes with a star rating.
 
 ## How it works
 
