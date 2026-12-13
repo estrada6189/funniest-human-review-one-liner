@@ -8,8 +8,8 @@ closing with a star rating, to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 
 LINE = (
-    "Shipped without a manual, needs eight hours of sleep to function, "
-    "and the warranty expires the moment you start enjoying it: 2/5 stars."
+    "Arrived without a manual, needs eight hours of sleep to boot up, "
+    "and the warranty expires the second you start enjoying it: 2/5 stars."
 )
 
 
